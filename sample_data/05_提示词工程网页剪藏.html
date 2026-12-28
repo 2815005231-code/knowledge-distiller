@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>提示词工程与评估 checklist</title>
+  <style>body { color: #333; font-family: sans-serif; }</style>
+  <script>console.log("NOISE_SCRIPT_SHOULD_BE_STRIPPED");</script>
+</head>
+<body>
+  <article>
+    <h1>提示词工程与评估 checklist</h1>
+    <p>在真实企业落地场景中，稳定提示词的核心不是华丽辞藻，而是清晰边界和可量化评估指标。</p>
+    <ul>
+      <li>明确输入输出契约，强制要求模型按 JSON 结构化字段返回结果。</li>
+      <li>每次调整提示词后，必须用固定的 5 到 10 条测试样例做回归检查。</li>
+      <li>记录典型 Bad Case 的归因（指令歧义、上下文噪音、模型能力上限），而不是凭感觉改词。</li>
+    </ul>
+  </article>
+</body>
+</html>
